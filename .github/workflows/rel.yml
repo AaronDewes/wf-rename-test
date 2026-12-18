@@ -1,4 +1,4 @@
-name: Release
+name: Pwn
 on:
   push:
     tags: ['v*']
