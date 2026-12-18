@@ -1,0 +1,10 @@
+name: Consumer
+on:
+  workflow_run:
+    workflows: [Release]
+    types: [completed]
+jobs:
+  consume:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "consumer triggered by ${{ github.event.workflow_run.name }} on ${{ github.event.workflow_run.head_branch }}"
